@@ -9,16 +9,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aas-core-works/aas-core3.2-typescript.git"
+    "url": "git+https://github.com/eclipse-aascw/aas-core3.2-typescript.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Eclipse AAS Core Works contributors",
   "license": "MIT",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/aas-core-works/aas-core3.2-typescript/issues"
+    "url": "https://github.com/eclipse-aascw/aas-core3.2-typescript/issues"
   },
-  "homepage": "https://github.com/aas-core-works/aas-core3.2-typescript#readme",
+  "homepage": "https://github.com/eclipse-aascw/aas-core3.2-typescript#readme",
   "publishConfig": {
     "access": "public"
   }

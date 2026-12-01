@@ -8,6 +8,8 @@ The SDK is not available yet. The npm package [@aas-core-works/aas-core3.2-types
 
 [@aas-core-works/aas-core3.2-typescript]: https://www.npmjs.com/package/@aas-core-works/aas-core3.2-typescript
 
+Please see the [Changelog](CHANGELOG.md) for the list of changes between versions.
+
 ## Contributing
 
 Before your contribution can be accepted, you must electronically sign the [Eclipse Contributor Agreement (ECA)].
